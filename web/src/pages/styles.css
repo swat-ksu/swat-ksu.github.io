@@ -1,5 +1,7 @@
 body {
-	background-color: black;
+	margin: 0;
+	background-color: white;
+	color: red;
 }
 
 nav {
@@ -8,67 +10,50 @@ nav {
 	align-items: center;
 	padding: 20px 30px;
 }
-
-.right-links {
-	display: flex;
-	gap: 25px;
-}
-
 a,
 a:visited {
-	color: white;
+	color: black;
 	text-decoration: none;
 	font-size: 24px;
 	text-align: center;
 }
 a:hover {
-	color: blueviolet;
+	color: white;
 }
 
 h1 {
-	color: white;
-	border-radius: 10px;
-	text-align: center;
+	color: black;
+
+	text-align: left;
 	font-family: "IBM Plex Sans", "Times New Roman", "Cooper";
 	font-size: 60px;
+	margin: 0px;
 }
-.getYlw {
-	background-color: #ffc629;
-	border-radius: 4px;
-	padding: 5px;
-}
-.ySwAT,
-.ySwAT:visited {
-	color: #ffc629;
-}
-img {
-	display: block;
-	margin: 0 auto;
-	border-radius: 10px;
-}
+
 h2 {
 	font-weight: bold;
-	color: white;
+	color: black;
 	text-align: center;
-	font-size: 60px;
+	font-size: 40px;
+	margin: 0px;
 }
 p {
-	color: white;
-	font-size: 30px;
+	color: black;
+	font-size: 20px;
 	text-align: center;
 }
 .navbar {
 	position: sticky;
 	top: 0;
 	z-index: 100;
-	background-color: grey;
-	border-bottom: 1px solid var(--color-border, #e5e5e5);
+	background-color: #ffc629;
 }
 
 .navbar nav {
-	display: flex;
+	display: -ms-grid;
 	gap: 1rem;
 	padding: 0.75rem 1rem;
+	align-items: end;
 }
 h2,
 h3 {
@@ -78,11 +63,49 @@ h3 {
 html {
 	scroll-behavior: smooth;
 }
-.research {
-	text-align: center;
-	font-size: 30px;
-	color: green;
+
+ul {
+	border-radius: 10px;
+	color: black;
+	background-color: lightgrey;
+	padding: 20px;
+	margin: 20px;
 }
-.body {
+h3 {
+	color: black;
+}
+p {
+	color: black;
+}
+.box {
+	height: 730px;
+	width: auto;
 	background-color: black;
+	margin: 0 auto;
+	padding: 20px;
+	margin-bottom: 0px;
+	display: grid;
+	place-items: center;
+	color: white;
+}
+.threeWay {
+	background-color: skyblue;
+}
+.schedule {
+	background-color: lightgreen;
+}
+.projects {
+	background-color: lightgoldenrodyellow;
+}
+#intro {
+	color: white;
+	font-size: 50px;
+}
+.trwBox {
+	background-color: aqua;
+	height: 250px;
+	width: 250px;
+	display: grid;
+	place-items: center;
+	margin: auto;
 }
